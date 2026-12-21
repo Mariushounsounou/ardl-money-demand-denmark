@@ -1,0 +1,5 @@
+"variable","levels_decision","differences_decision","integration_order"
+"LRM","non-stationary","inconclusive","I(2) or higher cannot be excluded"
+"LRY","non-stationary","stationary","I(1)"
+"IBO","non-stationary","stationary","I(1)"
+"IDE","non-stationary","stationary","I(1)"

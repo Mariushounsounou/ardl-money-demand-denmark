@@ -1,0 +1,33 @@
+"variable","transformation","test","h0","statistic","p_value","critical_5pct","lags","reject_h0","suggests","p_value_is_table_bound"
+"LRM","level","ADF tseries (constant and trend)","unit root",-1.48820273208563,0.780796803511735,NA,3,FALSE,"unit root not rejected",FALSE
+"LRM","level","KPSS level","stationary",0.780551818080257,0.01,NA,3,TRUE,"non-stationary",TRUE
+"LRM","level","KPSS trend","trend stationary",0.275123152678402,0.01,NA,3,TRUE,"non-stationary",TRUE
+"LRM","level","ADF urca trend (AIC lags)","unit root",-2.09126092793952,NA,-3.45,4,FALSE,"unit root not rejected",FALSE
+"LRM","first_difference","ADF tseries (constant and trend)","unit root",-2.09038228182041,0.538106209496414,NA,3,FALSE,"unit root not rejected",FALSE
+"LRM","first_difference","KPSS level","stationary",0.203884077724253,0.1,NA,3,FALSE,"stationarity not rejected",TRUE
+"LRM","first_difference","KPSS trend","trend stationary",0.106838524706132,0.1,NA,3,FALSE,"stationarity not rejected",TRUE
+"LRM","first_difference","ADF urca drift (AIC lags)","unit root",-2.77234394566431,NA,-2.89,4,FALSE,"unit root not rejected",FALSE
+"LRY","level","ADF tseries (constant and trend)","unit root",-2.66951237206305,0.304750202674573,NA,3,FALSE,"unit root not rejected",FALSE
+"LRY","level","KPSS level","stationary",0.878520511173878,0.01,NA,3,TRUE,"non-stationary",TRUE
+"LRY","level","KPSS trend","trend stationary",0.151014053849276,0.0458216217922701,NA,3,TRUE,"non-stationary",FALSE
+"LRY","level","ADF urca trend (AIC lags)","unit root",-2.42450877417227,NA,-3.45,4,FALSE,"unit root not rejected",FALSE
+"LRY","first_difference","ADF tseries (constant and trend)","unit root",-4.17967625666859,0.01,NA,3,TRUE,"stationary",FALSE
+"LRY","first_difference","KPSS level","stationary",0.0674998009759032,0.1,NA,3,FALSE,"stationarity not rejected",TRUE
+"LRY","first_difference","KPSS trend","trend stationary",0.0506252342415576,0.1,NA,3,FALSE,"stationarity not rejected",TRUE
+"LRY","first_difference","ADF urca drift (AIC lags)","unit root",-4.88229156177847,NA,-2.89,4,TRUE,"stationary",FALSE
+"IBO","level","ADF tseries (constant and trend)","unit root",-1.76394009155454,0.669679592361659,NA,3,FALSE,"unit root not rejected",FALSE
+"IBO","level","KPSS level","stationary",0.48892467598877,0.0441611090115384,NA,3,TRUE,"non-stationary",FALSE
+"IBO","level","KPSS trend","trend stationary",0.296430832447364,0.01,NA,3,TRUE,"non-stationary",TRUE
+"IBO","level","ADF urca trend (AIC lags)","unit root",-2.18520970823875,NA,-3.45,4,FALSE,"unit root not rejected",FALSE
+"IBO","first_difference","ADF tseries (constant and trend)","unit root",-4.29149252905259,0.01,NA,3,TRUE,"stationary",FALSE
+"IBO","first_difference","KPSS level","stationary",0.141071981672558,0.1,NA,3,FALSE,"stationarity not rejected",TRUE
+"IBO","first_difference","KPSS trend","trend stationary",0.0604026086488549,0.1,NA,3,FALSE,"stationarity not rejected",TRUE
+"IBO","first_difference","ADF urca drift (AIC lags)","unit root",-3.96280045146908,NA,-2.89,4,TRUE,"stationary",FALSE
+"IDE","level","ADF tseries (constant and trend)","unit root",-2.19317389399752,0.496706067299006,NA,3,FALSE,"unit root not rejected",FALSE
+"IDE","level","KPSS level","stationary",0.246750391482382,0.1,NA,3,FALSE,"stationarity not rejected",TRUE
+"IDE","level","KPSS trend","trend stationary",0.22126917278668,0.01,NA,3,TRUE,"non-stationary",TRUE
+"IDE","level","ADF urca trend (AIC lags)","unit root",-2.39766736076431,NA,-3.45,4,FALSE,"unit root not rejected",FALSE
+"IDE","first_difference","ADF tseries (constant and trend)","unit root",-4.00212762655856,0.0160963337215811,NA,3,TRUE,"stationary",FALSE
+"IDE","first_difference","KPSS level","stationary",0.0706683656111175,0.1,NA,3,FALSE,"stationarity not rejected",TRUE
+"IDE","first_difference","KPSS trend","trend stationary",0.0501632280683305,0.1,NA,3,FALSE,"stationarity not rejected",TRUE
+"IDE","first_difference","ADF urca drift (AIC lags)","unit root",-4.78060955628834,NA,-2.89,4,TRUE,"stationary",FALSE

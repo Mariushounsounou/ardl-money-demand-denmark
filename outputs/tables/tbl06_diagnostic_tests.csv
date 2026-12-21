@@ -1,0 +1,7 @@
+"test","h0","statistic","p_value","reject_h0","note"
+"Breusch-Godfrey, order 1","no serial correlation",1.11917732216607,0.290095666724441,FALSE,"as in the original script"
+"Breusch-Godfrey, order 4","no serial correlation",1.17020687918396,0.340693829527713,FALSE,"F version, quarterly data"
+"Breusch-Pagan","homoscedasticity",4.48146193622763,0.973101455022437,FALSE,""
+"Jarque-Bera","normal residuals",85.2391648082958,0,TRUE,""
+"Smallest AR root modulus","all roots outside the unit circle",1.26829318013069,NA,NA,"stable (modulus > 1)"
+"OLS-CUSUM","stable parameters",0.506381805763127,0.959715919663804,FALSE,""

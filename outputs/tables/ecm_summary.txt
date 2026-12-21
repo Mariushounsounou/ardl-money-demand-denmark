@@ -1,0 +1,32 @@
+
+Time series regression with "zooreg" data:
+Start = 4, End = 55
+
+Call:
+dynlm::dynlm(formula = full_formula, data = data, start = start, 
+    end = end)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.029939 -0.008856 -0.002562  0.008190  0.072577 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   2.62019    0.50629   5.175 6.02e-06 ***
+d(L(LRM, 1)) -0.26394    0.09277  -2.845  0.00683 ** 
+d(L(LRM, 2))  0.26867    0.09345   2.875  0.00632 ** 
+d(LRY)        0.67280    0.11785   5.709 1.04e-06 ***
+d(IBO)       -1.07852    0.30628  -3.521  0.00105 ** 
+d(L(IBO, 1))  0.70701    0.44995   1.571  0.12362    
+d(L(IBO, 2))  0.99468    0.37492   2.653  0.01121 *  
+d(IDE)        0.12546    0.48865   0.257  0.79862    
+d(L(IDE, 1)) -1.40786    0.49468  -2.846  0.00682 ** 
+ect          -0.41685    0.08062  -5.170 6.11e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.01841 on 42 degrees of freedom
+  (0 observations deleted due to missingness)
+Multiple R-squared:  0.7458,	Adjusted R-squared:  0.6914 
+F-statistic: 13.69 on 9 and 42 DF,  p-value: 6.323e-10
+

@@ -1,0 +1,15 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+*.Rcheck/
+
+# Generated intermediate objects (can be rebuilt with run_analysis.R)
+outputs/objects/
+outputs/session_info.txt
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/

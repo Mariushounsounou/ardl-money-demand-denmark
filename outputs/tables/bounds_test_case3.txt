@@ -1,0 +1,11 @@
+
+	Bounds F-test (Wald) for no cointegration
+
+data:  d(LRM) ~ L(LRM, 1) + L(LRY, 1) + L(IBO, 1) + L(IDE, 1) + d(L(LRM,     1)) + d(L(LRM, 2)) + d(LRY) + d(IBO) + d(L(IBO, 1)) + d(L(IBO,     2)) + d(IDE) + d(L(IDE, 1))
+F = 6.2059, Lower-bound I(0) = 3.2244, Upper-bound I(1) = 4.3542, p-value
+= 0.004146
+alternative hypothesis: Possible cointegration
+null values:
+   k    T 
+   3 1000 
+
